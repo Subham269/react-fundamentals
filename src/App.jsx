@@ -2,6 +2,7 @@ import { useState,useEffect } from 'react'
 import Call from './Card'
 import Joke from './joke'
 import Todo from './todo'
+import Color from './colo'
 function App()
 {
   
@@ -36,7 +37,7 @@ function App()
       <Call name="Jane Smith" role="Backend Developer" />
       <Joke/>
       <Todo/>
-      
+      <Color/>
     </div>
   )
 }
