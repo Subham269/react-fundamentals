@@ -8,12 +8,12 @@ function App()
 {
   return (
     <div>
-      <nav>
-        <Link to="/home">Home</Link>
-        <Link to="/Cardpage">Cards</Link>
-        <Link to="/joke">Joke!</Link>
-        <Link to="/todo">Todo</Link>
-        <Link to="/colo">Color</Link>
+      <nav className="gap-6 flex items center px-4 py-2 ">
+        <Link className="text-blue-500 hover:text-blue-700 hover:underline font-medium" to="/home">Home</Link>
+        <Link className="text-blue-500 hover:text-blue-700 hover:underline font-medium"to="/Cardpage">Cards</Link>
+        <Link className="text-blue-500 hover:text-blue-700 hover:underline font-medium" to="/joke">Joke!</Link>
+        <Link className="text-blue-500 hover:text-blue-700 hover:underline font-medium"to="/todo">Todo</Link>
+        <Link className="text-blue-500 hover:text-blue-700 hover:underline font-medium" to="/colo">Color</Link>
       </nav>
 
       <Routes>
